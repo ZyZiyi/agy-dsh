@@ -1,0 +1,11 @@
+{
+  "agy-dsh-mode": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node scripts/agy-dsh-hook.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

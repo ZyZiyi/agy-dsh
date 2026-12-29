@@ -1,0 +1,12 @@
+{
+  "name": "agy-dsh",
+  "displayName": "agy-dsh",
+  "version": "1.0.0",
+  "description": "在 Google Antigravity 中拆分任务、调度DeepSeek Harness 桌面版或网页版的多个会话并审查结果。支持工作池复用、人工审批提醒和事件驱动的回复接收。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 agy-dsh 面板，查看 DeepSeek Harness 桌面版与网页版的连接状态",
+    "把当前需求拆解并并发派发给本对话绑定的 DeepSeek Harness 会话执行，你负责审查验收",
+    "退出 DSH 指挥模式并汇报所有会话当前进度"
+  ]
+}

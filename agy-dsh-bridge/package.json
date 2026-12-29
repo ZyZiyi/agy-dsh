@@ -1,0 +1,24 @@
+{
+  "name": "agy-dsh-bridge",
+  "version": "1.0.0",
+  "description": "Local loopback zero-polling bridge plugin for connecting DeepSeek Harness Desktop and Web to agy-dsh on Antigravity",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "antigravity",
+    "bridge"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
